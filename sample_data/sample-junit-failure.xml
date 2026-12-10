@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<testsuite name="checkout" tests="1" failures="1">
+  <testcase classname="tests.test_checkout" name="test_checkout_total">
+    <failure message="AssertionError: expected total 1200, got 1500">AssertionError: expected total 1200, got 1500</failure>
+  </testcase>
+</testsuite>
